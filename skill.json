@@ -1,0 +1,21 @@
+{
+  "name": "skill-forge",
+  "version": "1.0.0",
+  "description": "Auto-generates new OpenClaw skills from observed user patterns. Secure compiler pipeline: observe, crystallize, generate, scan, review, deploy.",
+  "entrypoints": [],
+  "files": [
+    "SKILL.md",
+    "skill.json",
+    "scripts/_common.py",
+    "scripts/observe.py",
+    "scripts/crystallize.py",
+    "scripts/generate.py",
+    "scripts/scan.py",
+    "scripts/review.py",
+    "scripts/deploy.py",
+    "scripts/rollback.py",
+    "scripts/forge.py",
+    "templates/basic.py.tmpl",
+    "templates/basic-skill.md.tmpl"
+  ]
+}
